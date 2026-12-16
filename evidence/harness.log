@@ -1,0 +1,27 @@
+case=no-counterparty-sig result=temBAD_SIGNER expected=temBAD_SIGNER status=PASS
+case=principal-zero result=temINVALID expected=temINVALID status=PASS
+case=origination-over-principal result=temINVALID expected=temINVALID status=PASS
+case=rate-over-max result=temINVALID expected=temINVALID status=PASS
+case=rate-max-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=interval-too-short result=temINVALID expected=temINVALID status=PASS
+case=grace-over-interval result=temINVALID expected=temINVALID status=PASS
+case=preflight-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=schedule-normal result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=schedule-overflow result=tecKILLED expected=tecKILLED status=PASS
+case=schedule-grace-overflow result=tecKILLED expected=tecKILLED status=PASS
+case=broker-missing result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=owner-not-involved result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=borrower-missing result=terNO_ACCOUNT expected=terNO_ACCOUNT status=PASS
+case=vault-at-maximum result=tecLIMIT_EXCEEDED expected=tecLIMIT_EXCEEDED status=PASS
+case=gates-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=account-deletion-broker-gone result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=counterparty-fee-single result=20 expected=20 status=PASS
+case=counterparty-fee-multisig result=40 expected=40 status=PASS
+case=resource-exhaustion-1000-loans result=1000 expected=1000 status=PASS
+case=resource-exhaustion-fee-bound result=25 expected=25 status=PASS
+case=manifest-report.md result=580bc7c215116bd6f00ef9350b314f23b2a5a5aa7851aa7fcad83fbce66ec12f expected=580bc7c215116bd6f00ef9350b314f23b2a5a5aa7851aa7fcad83fbce66ec12f status=PASS
+case=manifest-README.md result=485b48617df6ddd394177cfc4c8a61c9800be1e35c888082db4760b557e6e2ac expected=485b48617df6ddd394177cfc4c8a61c9800be1e35c888082db4760b557e6e2ac status=PASS
+case=manifest-tamper-detected result=True expected=True status=PASS
+manifest-tamper recorded=580bc7c215116bd6f00ef9350b314f23b2a5a5aa7851aa7fcad83fbce66ec12f actual=c17bbff0a8cf6f5584be4a3c3901e694c2b9295f530d9c96a4cd9fea75190f19
+cases=24 passed=24
+harness=PASS
